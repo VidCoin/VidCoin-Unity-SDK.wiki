@@ -1,5 +1,3 @@
-# Vidcoin Unity - QuickStart Guide
-
 ## Overview						
 Vidcoin SDK enables you to broadcast videos in your games in order to give users access to restricted content or to obtain virtual currency for free.
 This document and the archive contain all the information you need in order to integrate our solution and start broadcasting videos. You’ll find an integration example inside unitypackage. You can also contact us directly at publishers@vidcoin.com.
